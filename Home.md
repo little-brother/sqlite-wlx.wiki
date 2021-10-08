@@ -19,7 +19,7 @@ Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.in
 |splitter-width|200|
 |max-column-width|300|
 
-### How to build
+# How to build
 ```
 set "dir=%cd%"
 echo %dir%

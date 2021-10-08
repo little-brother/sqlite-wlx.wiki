@@ -12,7 +12,7 @@
 |Ctrl + Tab | Switch focus to the previous control |
 
 # Settings
-Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
+Check `sqlite-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
 | Key | Default|
 |-----|--------|
 |font-size|16|

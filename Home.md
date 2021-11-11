@@ -10,15 +10,33 @@
 |Ctrl + Mouse wheel| Change font size |
 |Tab | Switch focus to the next control | 
 |Ctrl + Tab | Switch focus to the previous control |
+|F1|Open Wiki 
+|F11|Toggle full screen mode
 
 # Settings
-Check `sqlite-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
+Check `sqlite-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
+If the plugin folder contains `sqlite-wlx.ini` then settings will be read from it.
 | Key | Default|
 |-----|--------|
 |font|Arial|
 |font-size|16|
 |splitter-width|200|
 |max-column-width|300|
+|cache-size|2000 (rows)|
+|delete-journal|0|
+|filter-row|1|
+|filter-align|0 (-1 - left, 0 - center, 1 - right)|
+|dark-theme|0|
+|text-color|RGB(0, 0, 0)|
+|back-color|RGB(255, 255, 255)|
+|filter-text-color|RGB(0, 0, 0)|
+|filter-back-color|RGB(240, 240, 240)|
+|splitter-color|as button (system)|
+|text-color-dark|RGB(220, 220, 220)|
+|back-color-dark|RGB(32, 32, 32)|
+|filter-text-color-dark|RGB(255, 255, 255)|
+|filter-back-color-dark|RGB(60, 60, 60)|
+|splitter-color-dark|as button (system)|
 
 # How to build
 ```

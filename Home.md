@@ -38,6 +38,8 @@ If the plugin folder contains `sqlite-wlx.ini` then settings will be read from i
 |filter-back-color-dark|RGB(60, 60, 60)|
 |splitter-color-dark|as button (system)|
 
+> RGB color is a integer value. You can use [Get Color Picker](https://board.flatassembler.net/topic.php?t=19899) utility to get the integer by a color. 
+
 # How to build
 ```
 set "dir=%cd%"
